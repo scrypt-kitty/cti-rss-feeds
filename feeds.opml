@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <opml version="1.0">
     <head>
-        <title>Consolidated Threat Intel Feeds</title>
+        <title>Consolidated Cybersecurity Threat Intel Feeds</title>
     </head>
     <body>
         <outline text="/r/cybersecurity" title="/r/cybersecurity" type="rss"
